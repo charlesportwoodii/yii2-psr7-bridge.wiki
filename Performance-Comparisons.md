@@ -99,6 +99,7 @@ while ($request = $psr7->acceptRequest()) {
 #### Technical Notes
 
 - Yii2 has ~ 0.33% failure rate due to out-of-memory exceptions that occur. For the time being this is likely unavoidable without more explicit gc cleanups by the `yii\Psr7\web\Application` component.
+- The failure rate only shows up in siege tests. Normal browsing doesn't trigger the error at the same frequency.
 - Throughput and Data transferred rates will be lower since go's built in web server is handling static assets in `web/assets` and `web/css`.
 - PSR7 implementation has roughly 183.92% performance increase even with errors.
 - PSR7 implementation can process roughly 180.13% more requests than the built in PHP web server.

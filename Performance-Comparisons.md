@@ -253,8 +253,8 @@ The workload listed here is more comparable to the Docker Nginx/FPM configuratio
 - The failure rate only shows up in siege tests. Normal browsing doesn't trigger the error at the same frequency.
 - Throughput and Data transferred rates will be lower since go's built in web server is handling static assets in `web/assets` and `web/css`.
 - Compared to the built in PHP server:
-  - 190% improvement from PHP's built in server
+  - Single worker process has a 190% improvement from PHP's built in server
 - Compared to Nginx:
-  - A single worker Nginx process with a full FPM pool is ~15% more efficient than a _single_ go worker process.
+  - A single worker Nginx process with a full FPM pool is 15% more performant than a _single_ go worker process.
   - In comparison to a 4 worker Nginx process, 4 roadrunner workers have a 160% advantage over an optimized Nginx configuration. Compare 133126 roadrunner transactions vs 51196 nginx transactions.
    

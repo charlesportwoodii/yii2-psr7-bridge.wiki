@@ -249,7 +249,6 @@ The workload listed here is more comparable to the Docker Nginx/FPM configuratio
 
 #### Technical Notes
 
-- Yii2 has ~ 0.33% failure rate due to out-of-memory exceptions that occur. This seems to be consistent regardless of the worker numbers or attempts. For the time being this is likely unavoidable without more explicit gc cleanups by the `yii\Psr7\web\Application` component.
 - The failure rate only shows up in siege tests. Normal browsing doesn't trigger the error at the same frequency.
 - Throughput and Data transferred rates will be lower since go's built in web server is handling static assets in `web/assets` and `web/css`.
 - Compared to the built in PHP server:

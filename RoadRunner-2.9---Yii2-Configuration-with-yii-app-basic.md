@@ -1,6 +1,6 @@
 
 .rr.yaml
-```
+```yaml
 ---
 http:
   address: "0.0.0.0:8081"
@@ -18,7 +18,7 @@ server:
 ```
 
 web/roadrunner
-```
+```php
 #!/usr/bin/env php
 <?php
 
@@ -69,7 +69,7 @@ try {
 ```
 
 composer.json
-```
+```json
 "require": {
         "php": ">=5.6.0",
         "yidas/yii2-bower-asset": "2.0.13.1",
@@ -82,7 +82,7 @@ composer.json
 ```
 
 web/config.php
-```
+```php
 [
  'aliases' => [
         '@bower' => '@vendor/yidas/yii2-bower-asset/bower',

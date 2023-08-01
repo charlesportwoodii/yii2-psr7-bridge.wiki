@@ -89,7 +89,7 @@ web/config.php
         '@bower' => '@vendor/yidas/yii2-bower-asset/bower',
         '@npm'   => '@vendor/npm-asset',
     ],
-'request' => [
+         'request' => [
             'class' => \yii\Psr7\web\Request::class,
             'enableCookieValidation' => false,
             'enableCsrfValidation' => false,
@@ -103,5 +103,11 @@ web/config.php
             'class' => \yii\Psr7\web\Response::class,
             'charset' => 'UTF-8'
         ],
+        'urlManager' => [
+            'class'                 => \yii\web\UrlManager::class,
+            'showScriptName'        => false,
+            'enableStrictParsing'   => false,
+            'enablePrettyUrl'       => true
+        ]
 ]
 ```
